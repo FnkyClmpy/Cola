@@ -1,76 +1,120 @@
-Cola "Open-Source-ish" License (COSIL v1.0)
-(Source-Available)
+[Cola "Open-Source-ish" License v1.4]
+          (source-available)
 
-Copyright (c) 2026 Elijah "Mike" Franklin and Contributors
+Copyright (c) 2026 Elijah "Mike" Franklin. All Rights Reserved.
 
 1. Definitions
 
-- "Project Maintainer" means Elijah "Mike" Franklin, or any successor explicitly designated in writing by Elijah "Mike" Franklin.
-- "Contributor" means any individual or legal entity that submits modifications or additions to the Covered Code for inclusion in the project.
-- "Copyright Holder" means the Project Maintainer and all Contributors, each with respect to their respective contributions.
-- "Original Code" means the software source code and associated files originally distributed under this License.
-- "Derivative Work" means any work, in source or binary form, that modifies, incorporates, or statically links to the Original Code. An independent work that merely dynamically links to an unmodified library of Original Code through its standard public interfaces is not a Derivative Work, provided the Original Code library remains unmodified and replaceable.
-- "Covered Code" means the Original Code, any Derivative Work, or any combination thereof.
-- "Aggregate" means a compilation of Covered Code with other separate and independent programs (such as an operating system distribution, package repository, or installation image) where the independent programs are not Derivative Works of the Covered Code. Inclusion of Covered Code in an Aggregate does not cause this License to apply to the other independent programs.
-- "You" (or "Your") means an individual or legal entity exercising rights under, and complying with all terms of, this License.
+- "Original Code" means the software source code and associated files originally distributed by the Copyright Holder under this License.
+- "Modified Code" means any file or work that modifies, adapts, or constitutes a derivative work of the Original Code under applicable copyright law. For clarity, independent software that merely communicates with, links to via standard documented interfaces, or runs alongside Covered Code without incorporating or deriving from its source code is not Modified Code.
+- "Covered Code" means the Original Code, Modified Code, or any combination thereof.
+- "Corresponding Source Code" means the complete, human-readable source code required to build, configure, link, install, and run the Covered Code from scratch—including all source files, header files, build scripts, Makefiles, configuration files, dependency manifests or lockfiles, required patches, installation scripts, and clear build instructions, plus any modifications made to included components. It does not require bundling standard system compilers, external OS toolchains, external third-party packages (provided their exact required versions and sources are clearly identified), or intermediate build artifacts automatically generated during normal compilation.
+- "Independent Component" means separate, standalone third-party software, libraries, utilities, drivers, or assets that are governed by their own licenses and are merely aggregated alongside Covered Code or communicated with via standard documented interfaces, without being derived from Covered Code.
+- "You" (or "Your") means an individual or legal entity exercising rights under, and complying with all of the terms of, this License.
+- "Copyright Holder" means the individual(s) or entity identified in the copyright notice above.
+- "Distribution" (and "Distribute") means transferring, publishing, or making copies of Covered Code available to any third party, in source or binary form, via download, physical media, or package repository.
+- "Network Deployment" means running Covered Code on a server, cloud instance, or network-accessible system where third parties interact with its functionality remotely, even if no binary or source files are downloaded by those users.
 
-2. Grant of License & Downstream Rights
+2. Grant of License and Downstream Recipients
 
-Subject to strict compliance with Sections 3, 4, and 5, the Copyright Holder hereby grants You a worldwide, royalty-free, non-exclusive license to use, reproduce, modify, display, perform, and distribute the Covered Code in source or binary form.
+- Direct Grant to You: Subject to the terms and conditions of this License, the Copyright Holder hereby grants You a worldwide, royalty-free, non-exclusive license to use, reproduce, modify, display, perform, and Distribute the Covered Code, in source or binary form, provided that You strictly comply with all applicable terms, conditions, and restrictions of this License.
+- Direct Downstream Licensing (No Sublicensing Needed): Each time You Distribute Covered Code, the recipient automatically receives a direct license from the Copyright Holder (and from contributors strictly to the extent of the copyright and patent rights granted under Section 9) to use, modify, and redistribute that Covered Code under the exact terms of this License, without needing individual permission from You or the Copyright Holder. You may not grant sublicenses, impose any extra restrictions on downstream recipients, or claim authority to enforce compliance on behalf of the Copyright Holder.
 
-Each time You redistribute the Covered Code, the recipient automatically receives a license directly from the original Copyright Holder(s) to use, modify, and distribute that Covered Code under the terms of this License. You may not impose any further restrictions on the recipients' exercise of the rights granted herein, and You may not sublicense the Covered Code under different terms.
+3. Mandatory Conditions (Share-Alike, Free Access & Credit)
 
-3. Mandatory Conditions (Copyleft, Free Access & Credit)
+- Source Code Availability (Copyleft): If You engage in Distribution or Network Deployment of any Covered Code to third parties, You must make the complete Corresponding Source Code for all Original Code and Modified Code publicly available online at no cost, without paywalls, mandatory account registration, or unreasonable download barriers, via a standard public version-control repository or archive under this exact License.
+- Combined Works & Third-Party Licensing Boundaries:
+  (a) Original Code and Modified Code must always be licensed under this exact License.
+  (b) Independent Components distributed alongside Covered Code (such as third-party utilities, C libraries, drivers, or stacks governed by GPL, BSD, MIT, Apache, or other licenses) remain governed strictly by their own respective licenses; COSIL grants no rights over Independent Components and does not require You to relicense them under COSIL where their own licenses do not permit it.
+  (c) If You combine Covered Code with third-party code into a single combined work (whether through static linking, dynamic linking, or other integration), You must comply with both this License and all applicable third-party licenses. Whether a combination constitutes a derivative work under a third-party license is governed by that third-party license and applicable law—not COSIL. If an irreconcilable conflict prevents You from satisfying both COSIL and an applicable third-party license, You may not Distribute the combined work.
+- Must Remain Free of Charge: You may not sell, rent, lease, paywall, or charge any fee for access to, use of, or Distribution of the Covered Code or any Modified Code. All Covered Code must remain free for anyone to access and use.
+- What Is Permitted Around the Edges: The "Must Remain Free of Charge" rule does not ban:
+  (a) Voluntary donations, tips, or sponsorships;
+  (b) Charging for optional, separate human technical support, consulting, or custom setup services (so long as the Covered Code itself remains freely available without paying);
+  (c) Selling physical hardware or media that includes Covered Code pre-installed, provided You charge only for the hardware or media, include the Covered Code at zero additional cost, and comply with all Corresponding Source Code and notice rules;
+  (d) Commercial products or Independent Components that merely communicate with unmodified or compliant Covered Code over standard documented APIs, network protocols, or separate processes without incorporating or deriving from Covered Code; or
+  (e) General-purpose hosting or infrastructure providers charging for raw compute, bandwidth, or unrelated services, provided they are not charging users specifically for access to Covered Code.
+- Mandatory Credit File: If You Distribute Original Code or Modified Code, You must include a plain-text file named CREDIT.md in the root directory of the distribution (or in the primary documentation/metadata directory where a root filesystem does not exist, such as embedded firmware or package formats) containing the following attribution text (substituting the actual project or component name if modified):
+  --------------------------------------------------
+  Software Name: [Cola Project Derivative/Cola Project Component
+  Original Creator: Elijah Franklin
+  License: Cola Open-Source-ish License (COSIL)
+  --------------------------------------------------
+- Retention of Notices: You must retain all copyright, patent, trademark, and attribution notices present in the Original Code, along with a copy of this License.
 
-- Source Code Availability (Binary & Network Copyleft):
-  (a) Binary Distribution: If You distribute Covered Code in binary or compiled form to third parties, You must make the complete, corresponding source code publicly available online at no charge via a standard, accessible repository (such as GitHub or Codeberg) under this License.
-  (b) Network Interaction: If You modify the Covered Code and make that modified version available for external third parties to interact with remotely over a computer network, You must make the complete, corresponding source code of Your modified version publicly available online at no charge under this License. Private internal use by an individual or within a single organization's internal network does not trigger this requirement.
-- No Sale of Covered Code: You may not sell, rent, lease, or charge any fee for the Covered Code itself, nor for access to its source code or binaries. You may charge a fee not exceeding the actual cost of physical media and shipping when distributing on physical storage (such as USB drives or optical discs), or charge for independent hardware, installation, or consulting services, provided the Covered Code itself remains available free of charge.
-- Mandatory Credit:
-  (a) Source Repositories: You must include a plain-text file named CREDIT.md in the root directory of the repository containing the attribution block below.
-  (b) Packaged & Binary Distributions: For OS packages (such as .deb, .rpm, or BSD ports) or binary-only distributions, You must include the attribution block below in at least one of the following: the package's installed license/documentation directory (e.g., /usr/share/licenses/), the accompanying documentation, an About screen, or command-line version/license output.
-  (c) Required Attribution Format (replace the bracketed field with the name of Your fork, package, or component, while preserving the upstream credit verbatim):
-      --------------------------------------------------
-      Project: [Name of Fork, Package, or Component]
-      Based on Cola Project by: Elijah "Mike" Franklin
-      License: Cola "Open-Source-ish" License (COSIL v1.0)
-      --------------------------------------------------
-- Retention of Notices: You must retain all existing copyright, patent, trademark, and attribution notices in the Covered Code, along with a full copy of this License.
+4. Strict Restrictions (No AI Training & Malicious Use)
 
-4. Contributions (Inbound = Outbound & Authority)
+You are expressly prohibited from using the Covered Code, in whole or in part, for any of the following purposes:
+- No AI / Machine Learning Training: You may not use the Covered Code, repository contents, or any dataset containing or reproducing Covered Code to train, fine-tune, or update the weights/parameters of any artificial intelligence, machine learning model, neural network, or automated code-generation system, nor may You generate model outputs designed to reproduce or memorize Covered Code for training purposes.
+- What Is NOT Restricted by the AI Clause: This restriction targets model training only. It does NOT prohibit:
+  (a) Using AI-assisted editors, static-analysis tools, linters, or code-review tools to inspect, debug, or write code for Covered Code—provided the tool does not retain, ingest, or use the Covered Code to train or fine-tune its underlying models;
+  (b) Normal runtime outputs generated by executing Covered Code (such as calculation results or user-created data that do not contain or reproduce Covered Code); or
+  (c) Standard human or automated software testing and QA of the Covered Code itself.
+  (Note: Hosting Covered Code on third-party platforms does not grant any additional rights under COSIL beyond those expressly granted by the Copyright Holder, subject to applicable platform terms of service.)
+- No Data Theft or Unauthorized Scraping: You may not use the Covered Code to harvest, scrape, exfiltrate, intercept, or collect personal or private data without explicit, informed authorization.
+- No Malicious Activity: You may not use, modify, or deploy the Covered Code to create malware, spyware, ransomware, exploits, unauthorized access tools, or to disrupt, damage, or gain unauthorized access to any computer system, network, or device.
 
-Unless explicitly stated otherwise in writing, any contribution intentionally submitted by You for inclusion in the Covered Code shall be licensed under the exact terms and conditions of this License, without any additional terms or conditions. By submitting a contribution, You represent and warrant that You are the original author of the contribution or otherwise possess the legal authority to grant the rights set forth in this License.
+5. Termination, Cure Period, and Downstream Protection
 
-5. Behavioral & Technical Restrictions
+- Automatic Termination: This License and the rights granted to You hereunder will terminate automatically if You fail to comply with any term or condition herein.
+- Cure Period for Unintentional Mistakes: If Your violation is an unintentional, non-malicious administrative or technical compliance error (such as an accidental missing notice, an incomplete archive, a broken repository link, or an accidental billing misconfiguration that is promptly refunded and disabled), Your license reinstates automatically if You completely fix the violation within 30 days after You actually receive written notice from the Copyright Holder (or within 30 days of discovering the error yourself if You report and fix it proactively). This cure opportunity applies to unintentional mistakes, provided You are not repeatedly ignoring compliance notices in bad faith.
+- Zero Grace for Deliberate Abuse: Intentional or material violations—including any deliberate breach of Section 4 (AI model training, data theft, or malicious activity), willful paywalling of Covered Code, or refusal to cure after notice—receive no cure period and terminate permanently upon occurrence.
+- Downstream Recipients Protected: Termination of Your rights under this Section does not terminate the licenses of downstream third parties who received Covered Code from You in compliance with this License, provided those downstream recipients remain in full compliance themselves.
+- Effect of Termination: Upon un-reinstated or permanent termination, You must immediately cease all use, reproduction, Distribution, and Network Deployment of the Covered Code and destroy all copies in Your possession or control.
 
-As an express condition of this License, You agree not to use the Covered Code for any of the following:
-- No AI / Machine Learning Model Training: You may not scrape, index, or use the Covered Code, its repository contents, or its execution outputs to train, fine-tune, evaluate, or build artificial intelligence models, machine learning datasets, or automated code-generation systems. This restriction does not prohibit an individual developer from querying an interactive AI assistant with portions of the Covered Code solely to debug, understand, or write code for their own personal or internal development work.
-- No Unauthorized Data Harvesting: You may not use the Covered Code to scrape, intercept, exfiltrate, or collect personal or private data without the explicit, informed authorization of the data owner.
-- No Malicious Activity: You may not use or deploy the Covered Code to create or distribute malware, ransomware, or exploits, or to disrupt or gain unauthorized access to any computer system or network. Authorized security research, penetration testing, and network administration conducted with the explicit permission of the system owner are permitted.
+6. Disclaimer of Warranty
 
-6. Trademarks & Patents
+THE COVERED CODE IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS, WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, OR NON-INFRINGEMENT. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE COVERED CODE IS WITH YOU.
 
-- No Trademark License: This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Project Maintainer (including "Cola" or "Cola Project"), except as required for reasonable and customary use in describing the origin of the Covered Code and reproducing the required attribution notice.
-- No Patent Grant: No patent license, express or implied, is granted under this License.
+7. Limitation of Liability
 
-7. Termination & Cure Period
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES, LOSS OF USE, DATA, OR PROFITS, OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT ARISING IN ANY WAY OUT OF THE USE OF THE COVERED CODE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-- Automatic Termination & 30-Day Cure: Your rights under this License will terminate automatically if You fail to comply with any of its terms. However, if You cure all violations within thirty (30) days after becoming aware of the non-compliance (or receiving written notice from the Project Maintainer), Your license is automatically reinstated unless the Project Maintainer terminates it permanently in writing due to willful or repeated violations.
-- Downstream Survival: Termination of Your rights under this section does not terminate the licenses of third parties who have received copies or rights from You under this License, provided those third parties remain in full compliance.
+8. Governing Law and Jurisdiction
 
-8. License Versions
+This License shall be governed by and construed in accordance with the laws of the State of Washington, United States, without regard to its conflict of law principles. Any legal action or proceeding arising under this License shall be brought exclusively in the state or federal courts located in Washington State, and You consent to the personal jurisdiction of such courts.
 
-The Project Maintainer may publish revised and/or new versions of the Cola "Open-Source-ish" License from time to time. Each version will be given a distinguishing version number. You may use, modify, and distribute the Covered Code under the terms of this version (v1.0) or, at Your option, any later version published by the Project Maintainer.
+9. Contributions (Approval Required, Copyright & Patent Grants)
 
-9. Disclaimer of Warranty
+- Approval Required: You are welcome to submit pull requests, patches, issue fixes, or comments, but nothing enters the official codebase unless the Copyright Holder or an explicitly trusted project maintainer approves and merges it.
+- Code Contributions vs. Ideas: Ordinary bug reports, feature requests, comments, and general suggestions that do not contain copyrightable code or assets are treated as non-confidential feedback that the Copyright Holder may use freely without obligation.
+- Contributor Copyright Grant: You retain copyright ownership of any copyrightable code or materials You submit ("Code Contribution"). Unless You and the Copyright Holder agree otherwise in a separate signed writing before submission, by submitting a Code Contribution, You grant the Copyright Holder (and all downstream recipients) a perpetual, irrevocable, worldwide, royalty-free, non-exclusive copyright license to use, reproduce, modify, display, perform, and distribute Your Code Contribution under the version of COSIL then governing the target repository, and to relicense Your Code Contribution for future releases under future versions of COSIL published by the Copyright Holder (including future versions that clarify terms or adjust restrictions). As reinforced in Section 12, this future-version relicensing permission applies only to future releases and does not retroactively alter the license terms already granted for prior releases.
+- Contributor Patent Grant: By submitting a Code Contribution, You also grant the Copyright Holder and all downstream recipients a perpetual, irrevocable, worldwide, royalty-free, non-exclusive patent license under any patent claims owned or licensable by You that are necessarily infringed by making, using, selling, offering for sale, importing, modifying, or distributing Your Code Contribution alone or in combination with the Covered Code (subject to the same defensive patent termination rules in Section 13).
+- Separate Written Agreements: Contributors may submit code under an alternative license or dual-licensing arrangement only if agreed to in writing by the Copyright Holder prior to merging.
+- Right to Submit: You represent that You have the legal right to grant the copyright and patent licenses above and that Your submission complies strictly with Section 4.
 
-THE COVERED CODE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE COVERED CODE RESTS WITH YOU.
+10. Responsibility for Third-Party Dependencies
 
-10. Limitation of Liability
+- Separate Licenses Remain Your Responsibility: While Section 3 governs how combined works are distributed, this Section governs Your operational responsibility when using third-party dependencies. Covered Code may pull in, link against, or depend on Independent Components or third-party packages, tools, or assets that carry their own licenses. Nothing in COSIL overrides, replaces, or weakens those third-party licenses.
+- Your Problem to Comply: If a third-party dependency has stricter rules, attribution requirements, or incompatible terms, You are responsible for reading and following them. Don't blame COSIL if You bundle or build against a dependency and violate its license.
+- No Warranty on Third-Party Stuff: Third-party dependencies are included or referenced as-is, with zero guarantee from the Copyright Holder that they work, stay maintained, stay free, or don't break tomorrow.
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL ANY COPYRIGHT HOLDER OR CONTRIBUTOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, WITHOUT LIMITATION, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES, LOSS OF USE, DATA, OR PROFITS, OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THE COVERED CODE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+11. Trademarks (Project Identity & Branding)
 
-11. Governing Law & Severability
+- No Trademark License for Specific Project Branding: While "cola" is an everyday word, this License gives You rights to the code only—it does not grant You any right or license to use the specific project names "Cola Project," "Cola Project Component," "Cola Open-Source-ish License," "COSIL," Elijah "Mike" Franklin's name, or any specific logos, icons, domains, or visual branding associated with this repository, except as strictly required to preserve mandatory legal notices and attribution under Section 3.
+- Descriptive References Permitted: You may make truthful, factual, descriptive statements identifying the origin of the software without asking permission—for example: "This distribution contains software derived from the Cola Project" or "Based on code licensed under COSIL"—so long as You follow the CREDIT.md and notice rules.
+- Don't Fake Official Backing: Beyond factual descriptive statements above, You may not use the Copyright Holder's names, specific project titles, or branding in a way that implies endorsement, sponsorship, affiliation, or official status without explicit written permission.
 
-- Governing Law: This License shall be governed by and construed in accordance with the laws of the State of Washington, United States, without regard to its conflict of law principles. For disputes involving parties located in the United States, exclusive jurisdiction and venue shall lie in the state and federal courts of Washington State. For parties outside the United States, nothing in this section overrides mandatory local statutory protections that cannot be waived by contract.
-- Severability: If any provision of this License is held to be invalid, illegal, or unenforceable by a court of competent jurisdiction, that provision shall be enforced to the maximum extent permissible, and the remaining provisions of this License shall remain in full force and effect.
+12. License Versioning and Updates
+
+- Versioned Releases: This License is published as version 1.4. The Copyright Holder may publish updated versions of COSIL in the future to patch loopholes or clarify terms.
+- Existing Releases Stay Put: Existing releases and commits remain governed by the exact version of COSIL under which they were distributed. A new license version does not retroactively alter the terms of already-issued releases.
+- New Releases and Voluntary Adoption: New releases may be published under newer versions of COSIL (where contributor grants permit), and existing recipients may voluntarily choose to adopt a newer version of COSIL for their own downstream distributions where legally permitted.
+
+13. Patent Grant
+
+- Limited Patent License: Subject to Your strict compliance with this License, the Copyright Holder grants You a non-exclusive, worldwide, royalty-free patent license under any patent claims owned or licensable by the Copyright Holder that are necessarily infringed by making, using, selling, offering for sale, importing, modifying, or distributing the Original Code as provided (and contributors grant the corresponding patent license for their Code Contributions under Section 9).
+- Defensive Patent Termination: The patent licenses granted under this License terminate immediately if You file any patent infringement lawsuit or counterclaim alleging that the Original Code or any approved Code Contribution itself infringes any patent.
+
+14. Authorized Security Research
+
+- Good-Faith Security Research Defined: Despite the restrictions in Section 4, good-faith security research—meaning legitimate vulnerability discovery, auditing, defensive testing, and developing controlled proof-of-concept code strictly necessary to demonstrate a vulnerability—is permitted when performed solely on Covered Code in an isolated environment that You own or have explicit written authorization to test.
+- Research Boundaries & Coordinated Disclosure Procedure: To qualify for this exception, You must:
+  (a) Never access, exfiltrate, or disrupt third-party systems or user data;
+  (b) Never weaponize, sell, or deploy exploits against unpatched production systems; and
+  (c) Report discovered vulnerabilities privately to the Copyright Holder first and wait at least 90 days before public disclosure.
+- Fallback If Maintainer Is Unresponsive or Unpatched: After the 90-day period expires—or sooner if active, widespread exploitation is already occurring in the wild and immediate user warning is necessary—You may responsibly publish technical details of the vulnerability even if the Copyright Holder has not responded, cannot reproduce the issue, has abandoned the project, or has not released a patch, provided You still refrain from publishing weaponized exploit payloads.
+
+15. Severability
+
+- If any provision, restriction, or part of this License is held by a court of competent jurisdiction to be invalid, illegal, or unenforceable, that specific part shall be limited or eliminated to the minimum extent necessary so that the remaining provisions of this License remain in full force and effect.
