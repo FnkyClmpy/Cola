@@ -1,4 +1,4 @@
 # Cola
 Cola Project
 
-Open-Source and Open-Source-ish Projects.
+Purely Open-Source Projects.
